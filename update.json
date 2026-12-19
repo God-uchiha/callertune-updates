@@ -1,0 +1,15 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "title": "First update test",
+  "notes": [
+    "This is a test of the CallerTune update notification",
+    "Smoother player and small fixes"
+  ],
+  "critical": false,
+  "minVersionCode": 1,
+  "apkUrl": "https://github.com/God-uchiha/callertune-updates/releases/download/v1.0.1/CallerTune-1.0.1.apk",
+  "sha256": "PUT_THE_64_CHARACTER_SHA256_HERE",
+  "sizeBytes": 0,
+  "releaseUrl": "https://github.com/God-uchiha/callertune-updates/releases/tag/v1.0.1"
+}
