@@ -1,5 +1,5 @@
 {
-  "versionCode": 2,
+  "versionCode": 3,
   "versionName": "1.1",
   "title": "Reliability and speed update",
   "notes": [
@@ -14,8 +14,8 @@
     "Problems are now recorded on your phone only (no names, numbers or audio, nothing is sent anywhere), so they can be fixed faster"
   ],
   "apkUrl": "https://github.com/God-uchiha/callertune-updates/releases/download/v1.1/app-debug.apk",
-  "sha256": "bef9295be399bf1627da05fe768273146b79f9164343f65706177c086706c375",
+  "sha256": "2cf6eee09dda782d9fc6057c4a1c95897a061a553f55ab29ecc3a947bc0fb822",
   "releaseUrl": "https://github.com/God-uchiha/callertune-updates/releases/tag/v1.1",
-  "sizeBytes": 0,
+  "sizeBytes": 198000000,
   "critical": false
 }
